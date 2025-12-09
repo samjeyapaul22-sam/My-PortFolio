@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>S.Rexshan — Portfolio</title>
+    <link rel="shortcut icon" href="./images/rex5.jpg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./Portfolio.css" />
+</head>
+
+<body>
+    <canvas id="scene"></canvas>
+
+    <header class="top-nav">
+        <div class="brand">S. Rexshan</div>
+        <nav class="dock">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-card glass">
+            <img class="avatar" src="./rex5.jpg" alt="S. Rexshan portrait" />
+            <div class="hero-text">
+                <h1>Hi, I’m Rexshan</h1>
+                <p>Math undergraduate turned developer — blending logic with design to build clean, responsive web
+                    experiences.</p>
+                <div class="cta-row">
+                    <a class="btn primary" href="#projects">View work</a>
+                    <a class="btn" href="#contact">Get in touch</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-badges">
+            <span class="badge">Java Full Stack</span>
+            <span class="badge">Java</span>
+            <span class="badge">SQL</span>
+            <span class="badge">Advance Java</span>
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+        </div>
+    </section>
+
+    <main>
+        <section id="about" class="section glass">
+            <h2>About</h2>
+            <p>
+                I’m a B.Sc Mathematics student (2022–2025) with a builder’s mindset. I enjoy crafting
+                intuitive interfaces and solving practical problems. I value clean design, thoughtful details,
+                and performance. Quick learner, adaptable, and team-spirited—ready to contribute.
+            </p>
+        </section>
+
+        <section id="skills" class="section">
+            <h2>Skills</h2>
+            <div class="grid cards">
+                <article class="card">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>Responsive layouts & accessibility</li>
+                        <li>Modern UI patterns (glassmorphism, micro‑interactions)</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Java fundamentals</li>
+                        <li>SQL databases</li>
+                        <li>Basic API integration</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Strengths</h3>
+                    <ul>
+                        <li>Pressure handling & decision making</li>
+                        <li>Communication & leadership</li>
+                        <li>Adaptable, goal‑driven, quick learner</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="education" class="section glass">
+            <h2>Education</h2>
+            <div class="timeline">
+                <div class="item">
+                    <h3>B.Sc Mathematics — St. Johns College, Palayamkottai</h3>
+                    <p>2022–2025 • 60%</p>
+                </div>
+                <div class="item">
+                    <h3>HSC — Margoschis Higher Secondary School, Nazareth</h3>
+                    <p>2020–2022 • 63%</p>
+                </div>
+                <div class="item">
+                    <h3>SSLC — James Matriculation School, Cruz Kovil</h3>
+                    <p>2019–2020 • 90%</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+            <div class="grid cards">
+                <article class="card">
+                    <h3>Church website UI</h3>
+                    <p>Responsive gallery with lightbox, dock navigation, custom cursors, and color‑harmonized
+                        backgrounds.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="hobbies" class="section glass">
+            <h2>Beyond code</h2>
+            <p>Badminton, Volleyball, Singing, Mobile Editing, Drawing.</p>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <div class="contact-grid">
+                <div class="card">
+                    <h3>Reach me</h3>
+                    <ul>
+                        <li><strong>Mobile:</strong> +91 9487248821</li>
+                        <li><strong>Email:</strong> rexshansam22@gmail.com</li>
+                        <li><strong>Location:</strong> Tuticorin, India</li>
+                        <li><strong>Languages:</strong> Tamil, English</li>
+                    </ul>
+                </div>
+                <form class="card" onsubmit="event.preventDefault(); alert('Thanks, Rexshan will get back to you!')">
+                    <h3>Say hello</h3>
+                    <label>Name</label>
+                    <input type="text" placeholder="Your name" required />
+                    <label>Email</label>
+                    <input type="email" placeholder="you@example.com" required />
+                    <label>Message</label>
+                    <textarea placeholder="What would you like to build?" rows="4" required></textarea>
+                    <button class="btn primary" type="submit">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer glass">
+        <p>© <span id="year"></span> S. Rexshan • Built with care and math‑driven logic</p>
+    </footer>
+
+    <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+    <script src="PortFolio.js"></script>
+</body>
+
+</html>
